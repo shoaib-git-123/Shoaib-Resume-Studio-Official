@@ -53,7 +53,7 @@ React, Vite, JavaScript, PWA and Netlify.
 
 ## Developer
 
-Designed and developed by Shoaib.
+Designed and developed by Mohammad Shoaib.
 
 ## About This Repository
 
